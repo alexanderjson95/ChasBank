@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "yFV1JR3kGBk=",
+  "success": true,
+  "projectFilePath": "/Users/yasinahmadi/Desktop/NETx25/BankProject/banken/bank/bank.csproj",
+  "expectedPackageFiles": [
+    "/Users/yasinahmadi/.nuget/packages/microsoft.netcore.app.ref/8.0.20/microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
+    "/Users/yasinahmadi/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.20/microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512",
+    "/Users/yasinahmadi/.nuget/packages/microsoft.netcore.app.host.osx-x64/8.0.20/microsoft.netcore.app.host.osx-x64.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
